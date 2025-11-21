@@ -28,19 +28,19 @@ namespace Biblioteca
             return $"Titolo: {Titolo}, Autore: {Autore}, Numero pagine: {NumeroPagine}, Editore: {Editore}, Anno di pubblicazione: {AnnoPubblicazione}";
         }
 
-        public int ReadingTime()
+        public string ReadingTime()
         {
             if(NumeroPagine < 100)
             {
-                return 60; //60 minuti
+                return "Tempo di lettura pari a 1 ora"; 
             }
             else if(NumeroPagine > 100 && NumeroPagine < 200)
             {
-                return 120; //120 minuti
+                return "Tempo di lettura pari a 2 ore";
             }
             else
             {
-                return 180;
+                return "Tempo di lettura superiore a 2 ore";
             }
         }
     }

@@ -12,7 +12,7 @@ namespace Biblioteca
         public string Via { get; set; }
         public int OrarioApertura { get; set; }
         public int OrarioChiusura { get; set; }
-        List<Libro> libri = new List<Libro>();
+        
 
         public Biblioteca(string _nome, string _via, int _orarioApertura, int _orarioChiusura) //creazione costruttore con parametri
         {
