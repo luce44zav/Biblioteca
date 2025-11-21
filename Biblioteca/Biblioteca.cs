@@ -8,5 +8,17 @@ namespace Biblioteca
 {
     internal class Biblioteca
     {
+        public string Nome {  get; set; }
+        public string Via { get; set; }
+        public int OrarioApertura { get; set; }
+        public int OrarioChiusura { get; set; }
+
+        public Biblioteca(string _nome, string _via, int _orarioApertura, int _orarioChiusura)
+        {
+            Nome = _nome;
+            Via = _via;
+            OrarioApertura = _orarioApertura;
+            OrarioChiusura = _orarioChiusura;
+        }
     }
 }
