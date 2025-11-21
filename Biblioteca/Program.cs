@@ -28,7 +28,16 @@ namespace Biblioteca
             libro.ReadingTime();
 
 
-            
+            Console.WriteLine("Inserisci il nome della biblioteca da cui vuoi prendere il libro");
+            string nome = Console.ReadLine();
+            Console.WriteLine("Inserisci la via della biglioteca");
+            string via = Console.ReadLine();
+            Console.WriteLine("Inserisci l'orario di apertura");
+            int orarioApertura = int.Parse(Console.ReadLine());
+            Console.WriteLine("Inserisci l'orario di chiusura");
+            int orarioChiusura = int.Parse(Console.ReadLine());
+
+            Biblioteca biblioteca = new Biblioteca(nome, via, orarioApertura, orarioChiusura);
         }
     }
 }
